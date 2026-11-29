@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "status": "forecast",
+  "updated": "2026-11-21",
+  "checked_at": "2026-11-21T18:15:07Z",
+  "last_run_summary": "CEF figures updated to the end of the third week of November: petrol 95 over-recovery R3.68/l, diesel 500ppm R1.58/l; trading days corrected for the 4 Nov election holiday.",
+  "period": {
+    "adjustment_month": "December 2026",
+    "adjustment_date": "2026-12-02",
+    "previous_adjustment_date": "2026-11-04",
+    "window_start": "2026-10-30",
+    "window_end": "2026-11-26",
+    "announce_window": "Fri 27 Nov to Mon 30 Nov",
+    "trading_days": 19,
+    "days_known": 14,
+    "cef_data_date": "2026-11-19",
+    "cef_label": "CEF data to 19 Nov",
+    "mid": {
+      "p95": -331,
+      "d": -115,
+      "date": "2026-11-13"
+    }
+  },
+  "fuels": {
+    "p93": {
+      "name": "Petrol 93",
+      "short": "Petrol 93",
+      "avg": -344,
+      "latest": null,
+      "coastal": 29.08,
+      "inland": 29.87,
+      "bfp": 1950,
+      "dom": 50,
+      "wholesale": false
+    },
+    "p95": {
+      "name": "Petrol 95",
+      "short": "Petrol 95",
+      "avg": -368,
+      "latest": null,
+      "coastal": 29.37,
+      "inland": 30.24,
+      "bfp": 1950,
+      "dom": 50,
+      "wholesale": false
+    },
+    "d500": {
+      "name": "Diesel 500ppm",
+      "short": "Diesel 500",
+      "avg": -158,
+      "latest": null,
+      "coastal": 29.98,
+      "inland": 30.85,
+      "bfp": 2400,
+      "dom": 150,
+      "wholesale": true
+    },
+    "d50": {
+      "name": "Diesel 50ppm",
+      "short": "Diesel 50",
+      "avg": -200,
+      "latest": null,
+      "coastal": 30.83,
+      "inland": 31.6,
+      "bfp": 2400,
+      "dom": 150,
+      "wholesale": true
+    },
+    "ip": {
+      "name": "Illuminating paraffin",
+      "short": "Paraffin",
+      "avg": -261,
+      "latest": null,
+      "coastal": null,
+      "inland": 27.22,
+      "bfp": 2550,
+      "dom": 0,
+      "wholesale": true
+    }
+  },
+  "official": {
+    "announced": false
+  },
+  "domestic_note": "Fuel levy relief shrinks on 2 Dec: petrol R1.50 to R1.00 (+50c/l), diesel R3.00 to R1.50 (+R1.50/l). Paraffin carries no fuel levy. Any slate levy change for December is not yet announced.",
+  "data_notes": [
+    "CEF figures exclude levy changes; the announced levy step is added separately.",
+    "Diesel 50ppm coastal price derived from the October coastal price less the official November change.",
+    "Latest data is BusinessTech's end of the third week of November, taken as 19 Nov; paraffin is its projected decrease, as paraffin carries no levy.",
+    "Mid-month reading is BusinessTech's 16 Nov data, reported as the 13 Nov CEF snapshot.",
+    "Trading days exclude the 4 Nov election public holiday."
+  ],
+  "calibration": {
+    "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
+    "petrol": 127,
+    "diesel": 238
+  },
+  "market": {
+    "brent_usd": 92.08,
+    "zar_per_usd": 17.35,
+    "as_of": "2026-11-19"
+  },
+  "history": [
+    {
+      "month": "Jan 2026",
+      "p95_mid": -12,
+      "p95_final": -66,
+      "d_mid": -88,
+      "d_final": -137
+    },
+    {
+      "month": "Feb 2026",
+      "p95_mid": -82,
+      "p95_final": -65,
+      "d_mid": -93,
+      "d_final": -50
+    },
+    {
+      "month": "Mar 2026",
+      "p95_mid": 2,
+      "p95_final": 20,
+      "d_mid": 45,
+      "d_final": 62
+    },
+    {
+      "month": "Apr 2026",
+      "p95_mid": 427,
+      "p95_final": 585,
+      "d_mid": 704,
+      "d_final": 1016
+    },
+    {
+      "month": "May 2026",
+      "p95_mid": 299,
+      "p95_final": 204,
+      "d_mid": 905,
+      "d_final": 589
+    },
+    {
+      "month": "Jun 2026",
+      "p95_mid": 19,
+      "p95_final": -42,
+      "d_mid": -441,
+      "d_final": -557
+    },
+    {
+      "month": "Jul 2026",
+      "p95_mid": -265,
+      "p95_final": -302,
+      "d_mid": -433,
+      "d_final": -467
+    },
+    {
+      "month": "Aug 2026",
+      "p95_mid": -126,
+      "p95_final": 1,
+      "d_mid": -47,
+      "d_final": 191
+    },
+    {
+      "month": "Sep 2026",
+      "p95_mid": 94,
+      "p95_final": 108,
+      "d_mid": 287,
+      "d_final": 268
+    },
+    {
+      "month": "Oct 2026",
+      "p95_mid": 241,
+      "p95_final": 333,
+      "d_mid": 204,
+      "d_final": 284
+    },
+    {
+      "month": "Nov 2026",
+      "p95_mid": 228,
+      "p95_final": 101,
+      "d_mid": 137,
+      "d_final": 142
+    }
+  ],
+  "sources": [
+    {
+      "label": "BusinessTech: CEF data to end of week 3 (20 Nov)",
+      "url": "https://businesstech.co.za/news/energy/885362/complete-u-turn-for-petrol-and-diesel-prices-in-south-africa/"
+    },
+    {
+      "label": "BusinessTech: mid-month CEF data (16 Nov)",
+      "url": "https://businesstech.co.za/news/?p=884434"
+    },
+    {
+      "label": "TopAuto: fuel levy relief schedule",
+      "url": "https://topauto.co.za/?p=167933"
+    }
+  ]
+}
