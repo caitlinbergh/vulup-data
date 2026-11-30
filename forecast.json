@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "forecast",
   "updated": "2026-11-30",
-  "checked_at": "2026-11-30T09:25:57Z",
-  "last_run_summary": "CEF figures updated to month-end data (26 Nov): petrol 95 over-recovery R4.07/l, diesel 500ppm R2.13/l; official December change not yet announced.",
+  "checked_at": "2026-11-30T18:43:09Z",
+  "last_run_summary": "Market data updated to 30 Nov (Brent $91.12, R17.36/$); official December change still not announced by Monday evening.",
   "period": {
     "adjustment_month": "December 2026",
     "adjustment_date": "2026-12-02",
@@ -87,7 +87,7 @@
     "Diesel 50ppm coastal price derived from the October coastal price less the official November change.",
     "Latest data is BusinessTech's month-end CEF data published 27 Nov, taken as 26 Nov, the last day of the window.",
     "Paraffin was not reported in month-end data, so its 19 Nov figure is kept.",
-    "DMPR had not announced the official December change by 30 Nov morning; trading days exclude the 4 Nov election holiday."
+    "DMPR had not announced the official December change by 30 Nov evening; trading days exclude the 4 Nov election holiday."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
@@ -95,9 +95,9 @@
     "diesel": 238
   },
   "market": {
-    "brent_usd": 95.44,
-    "zar_per_usd": 17.37,
-    "as_of": "2026-11-27"
+    "brent_usd": 91.12,
+    "zar_per_usd": 17.36,
+    "as_of": "2026-11-30"
   },
   "history": [
     {
