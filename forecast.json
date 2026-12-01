@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "status": "forecast",
+  "status": "announced",
   "updated": "2026-11-30",
-  "checked_at": "2026-11-30T18:43:09Z",
-  "last_run_summary": "Market data updated to 30 Nov (Brent $91.12, R17.36/$); official December change still not announced by Monday evening.",
+  "checked_at": "2026-12-01T18:44:05Z",
+  "last_run_summary": "DMPR announced the official December change on 1 Dec: petrol 93 and 95 down 352c/l, diesel 500ppm down 48c, diesel 50ppm down 94c, paraffin down 326c.",
   "period": {
     "adjustment_month": "December 2026",
     "adjustment_date": "2026-12-02",
@@ -79,15 +79,27 @@
     }
   },
   "official": {
-    "announced": false
+    "announced": true,
+    "announced_on": "2026-12-01",
+    "changes": {
+      "p93": -352,
+      "p95": -352,
+      "d500": -48,
+      "d50": -94,
+      "ip": -326
+    },
+    "source": {
+      "label": "SAnews: Petrol, diesel prices decrease ahead of festive season (1 Dec)",
+      "url": "https://www.sanews.gov.za/south-africa/petrol-diesel-prices-decrease-ahead-festive-season"
+    }
   },
-  "domestic_note": "Fuel levy relief shrinks on 2 Dec: petrol R1.50 to R1.00 (+50c/l), diesel R3.00 to R1.50 (+R1.50/l). Paraffin carries no fuel levy. Any slate levy change for December is not yet announced.",
+  "domestic_note": "Fuel levy relief shrinks on 2 Dec, so the general fuel levy rises 50c/l on petrol and R1.50/l on diesel (to 379.0c and 266.0c). The DMPR put the lower basic fuel price contribution at 436.50c/l for petrol and 303.59c/l for diesel; other domestic elements such as any slate levy change were not itemised.",
   "data_notes": [
     "CEF figures exclude levy changes; the announced levy step is added separately.",
     "Diesel 50ppm coastal price derived from the October coastal price less the official November change.",
     "Latest data is BusinessTech's month-end CEF data published 27 Nov, taken as 26 Nov, the last day of the window.",
     "Paraffin was not reported in month-end data, so its 19 Nov figure is kept.",
-    "DMPR had not announced the official December change by 30 Nov evening; trading days exclude the 4 Nov election holiday."
+    "Market data kept from 30 Nov: 1 Dec Brent quotes conflicted (below $92 vs $94.89)."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
