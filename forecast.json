@@ -1,56 +1,52 @@
 {
   "schema_version": 1,
-  "status": "announced",
+  "status": "awaiting_data",
   "updated": "2026-11-30",
-  "checked_at": "2026-12-01T18:44:05Z",
-  "last_run_summary": "DMPR announced the official December change on 1 Dec: petrol 93 and 95 down 352c/l, diesel 500ppm down 48c, diesel 50ppm down 94c, paraffin down 326c.",
+  "checked_at": "2026-12-02T18:55:00Z",
+  "last_run_summary": "Rolled over to the January 2027 cycle: December prices set from the published 2 Dec figures, December added to history, levy relief end (+100c petrol, +150c diesel) set as the January domestic change, market updated to 2 Dec.",
   "period": {
-    "adjustment_month": "December 2026",
-    "adjustment_date": "2026-12-02",
-    "previous_adjustment_date": "2026-11-04",
-    "window_start": "2026-10-30",
-    "window_end": "2026-11-26",
-    "announce_window": "Fri 27 Nov to Mon 30 Nov",
-    "trading_days": 19,
-    "days_known": 19,
-    "cef_data_date": "2026-11-26",
-    "cef_label": "CEF data to 26 Nov",
-    "mid": {
-      "p95": -331,
-      "d": -115,
-      "date": "2026-11-13"
-    }
+    "adjustment_month": "January 2027",
+    "adjustment_date": "2027-01-06",
+    "previous_adjustment_date": "2026-12-02",
+    "window_start": "2026-11-27",
+    "window_end": "2026-12-31",
+    "announce_window": "Fri 1 Jan to Mon 4 Jan",
+    "trading_days": 23,
+    "days_known": 0,
+    "cef_data_date": null,
+    "cef_label": "No CEF data yet",
+    "mid": null
   },
   "fuels": {
     "p93": {
       "name": "Petrol 93",
       "short": "Petrol 93",
-      "avg": -386,
+      "avg": null,
       "latest": null,
-      "coastal": 29.08,
-      "inland": 29.87,
+      "coastal": 25.56,
+      "inland": 26.35,
       "bfp": 1950,
-      "dom": 50,
+      "dom": 100,
       "wholesale": false
     },
     "p95": {
       "name": "Petrol 95",
       "short": "Petrol 95",
-      "avg": -407,
+      "avg": null,
       "latest": null,
-      "coastal": 29.37,
-      "inland": 30.24,
+      "coastal": 25.85,
+      "inland": 26.72,
       "bfp": 1950,
-      "dom": 50,
+      "dom": 100,
       "wholesale": false
     },
     "d500": {
       "name": "Diesel 500ppm",
       "short": "Diesel 500",
-      "avg": -213,
+      "avg": null,
       "latest": null,
-      "coastal": 29.98,
-      "inland": 30.85,
+      "coastal": 29.5,
+      "inland": 30.37,
       "bfp": 2400,
       "dom": 150,
       "wholesale": true
@@ -58,10 +54,10 @@
     "d50": {
       "name": "Diesel 50ppm",
       "short": "Diesel 50",
-      "avg": -259,
+      "avg": null,
       "latest": null,
-      "coastal": 30.83,
-      "inland": 31.6,
+      "coastal": 29.89,
+      "inland": 30.66,
       "bfp": 2400,
       "dom": 150,
       "wholesale": true
@@ -69,37 +65,24 @@
     "ip": {
       "name": "Illuminating paraffin",
       "short": "Paraffin",
-      "avg": -261,
+      "avg": null,
       "latest": null,
-      "coastal": null,
-      "inland": 27.22,
+      "coastal": 22.9,
+      "inland": 23.96,
       "bfp": 2550,
       "dom": 0,
       "wholesale": true
     }
   },
   "official": {
-    "announced": true,
-    "announced_on": "2026-12-01",
-    "changes": {
-      "p93": -352,
-      "p95": -352,
-      "d500": -48,
-      "d50": -94,
-      "ip": -326
-    },
-    "source": {
-      "label": "SAnews: Petrol, diesel prices decrease ahead of festive season (1 Dec)",
-      "url": "https://www.sanews.gov.za/south-africa/petrol-diesel-prices-decrease-ahead-festive-season"
-    }
+    "announced": false
   },
-  "domestic_note": "Fuel levy relief shrinks on 2 Dec, so the general fuel levy rises 50c/l on petrol and R1.50/l on diesel (to 379.0c and 266.0c). The DMPR put the lower basic fuel price contribution at 436.50c/l for petrol and 303.59c/l for diesel; other domestic elements such as any slate levy change were not itemised.",
+  "domestic_note": "The remaining fuel levy relief (R1.00/l petrol, R1.50/l diesel) ends on 5 Jan 2027, so the January change includes a levy increase of 100c/l on petrol and 150c/l on diesel; Treasury has announced no extension. Paraffin carries no fuel levy.",
   "data_notes": [
     "CEF figures exclude levy changes; the announced levy step is added separately.",
-    "Diesel 50ppm coastal price derived from the October coastal price less the official November change.",
-    "Latest data is BusinessTech's month-end CEF data published 27 Nov, taken as 26 Nov, the last day of the window.",
-    "Paraffin was not reported in month-end data, so its 19 Nov figure is kept.",
-    "Market data kept from 30 Nov: 1 Dec Brent quotes conflicted (below $92 vs $94.89)."
+    "December prices are the published 2 Dec figures (inland and coastal); paraffin coastal is now the published wholesale price.",
+    "December history finals remove the levy step (+50c petrol, +150c diesel); no slate change was itemised by the DMPR.",
+    "No CEF data for the January 2027 change has been published yet."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
@@ -107,9 +90,9 @@
     "diesel": 238
   },
   "market": {
-    "brent_usd": 91.12,
-    "zar_per_usd": 17.36,
-    "as_of": "2026-11-30"
+    "brent_usd": 95.17,
+    "zar_per_usd": 17.35,
+    "as_of": "2026-12-02"
   },
   "history": [
     {
@@ -188,6 +171,13 @@
       "p95_final": 101,
       "d_mid": 137,
       "d_final": 142
+    },
+    {
+      "month": "Dec 2026",
+      "p95_mid": -331,
+      "p95_final": -402,
+      "d_mid": -115,
+      "d_final": -198
     }
   ],
   "sources": [
