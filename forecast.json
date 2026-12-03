@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "awaiting_data",
   "updated": "2026-11-30",
-  "checked_at": "2026-12-02T18:55:00Z",
-  "last_run_summary": "Rolled over to the January 2027 cycle: December prices set from the published 2 Dec figures, December added to history, levy relief end (+100c petrol, +150c diesel) set as the January domestic change, market updated to 2 Dec.",
+  "checked_at": "2026-12-03T18:42:00Z",
+  "last_run_summary": "No new data found.",
   "period": {
     "adjustment_month": "January 2027",
     "adjustment_date": "2027-01-06",
@@ -82,7 +82,7 @@
     "CEF figures exclude levy changes; the announced levy step is added separately.",
     "December prices are the published 2 Dec figures (inland and coastal); paraffin coastal is now the published wholesale price.",
     "December history finals remove the levy step (+50c petrol, +150c diesel); no slate change was itemised by the DMPR.",
-    "No CEF data for the January 2027 change has been published yet."
+    "No CEF data for the January 2027 change had been published by 3 Dec."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
