@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "forecast",
   "updated": "2026-12-04",
-  "checked_at": "2026-12-04T18:42:00Z",
-  "last_run_summary": "No new data found.",
+  "checked_at": "2026-12-05T18:42:00Z",
+  "last_run_summary": "Market data updated to 4 Dec (Brent $91.63, R17.42/$); no CEF data newer than 3 Dec for the January 2027 change.",
   "period": {
     "adjustment_month": "January 2027",
     "adjustment_date": "2027-01-06",
@@ -83,7 +83,7 @@
     "December prices are the published 2 Dec figures (inland and coastal); paraffin coastal is now the published wholesale price.",
     "December history finals remove the levy step (+50c petrol, +150c diesel); no slate change was itemised by the DMPR.",
     "CEF figures are period averages from 27 Nov to 3 Dec; the latest-day figures are much smaller over-recoveries after the 2 Dec price cut.",
-    "No dated Brent price newer than 3 Dec was found, so market data is unchanged."
+    "No CEF daily PDF newer than 3 Dec was on the CEF site on 5 Dec; market data for 4 Dec is from Trading Economics."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
@@ -91,9 +91,9 @@
     "diesel": 238
   },
   "market": {
-    "brent_usd": 96.3,
-    "zar_per_usd": 17.37,
-    "as_of": "2026-12-03"
+    "brent_usd": 91.63,
+    "zar_per_usd": 17.42,
+    "as_of": "2026-12-04"
   },
   "history": [
     {
