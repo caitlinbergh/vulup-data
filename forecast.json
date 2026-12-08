@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "status": "forecast",
-  "updated": "2026-12-07",
-  "checked_at": "2026-12-07T18:50:00Z",
-  "last_run_summary": "CEF figures updated from the 4 Dec daily PDF (petrol 95 over-recovery 279c/l, diesel 500ppm 273c/l after 6 of 23 days) and market data updated to 7 Dec.",
+  "updated": "2026-12-08",
+  "checked_at": "2026-12-08T18:42:00Z",
+  "last_run_summary": "CEF figures updated from the 7 Dec daily PDF (petrol 95 over-recovery 246c/l, diesel 500ppm 269c/l after 7 of 23 days) and market data updated to 8 Dec.",
   "period": {
     "adjustment_month": "January 2027",
     "adjustment_date": "2027-01-06",
@@ -12,17 +12,17 @@
     "window_end": "2026-12-31",
     "announce_window": "Fri 1 Jan to Mon 4 Jan",
     "trading_days": 23,
-    "days_known": 6,
-    "cef_data_date": "2026-12-04",
-    "cef_label": "CEF data to 4 Dec",
+    "days_known": 7,
+    "cef_data_date": "2026-12-07",
+    "cef_label": "CEF data to 7 Dec",
     "mid": null
   },
   "fuels": {
     "p93": {
       "name": "Petrol 93",
       "short": "Petrol 93",
-      "avg": -268,
-      "latest": -52,
+      "avg": -236,
+      "latest": -44,
       "coastal": 25.56,
       "inland": 26.35,
       "bfp": 1950,
@@ -32,8 +32,8 @@
     "p95": {
       "name": "Petrol 95",
       "short": "Petrol 95",
-      "avg": -279,
-      "latest": -62,
+      "avg": -246,
+      "latest": -49,
       "coastal": 25.85,
       "inland": 26.72,
       "bfp": 1950,
@@ -43,8 +43,8 @@
     "d500": {
       "name": "Diesel 500ppm",
       "short": "Diesel 500",
-      "avg": -273,
-      "latest": -229,
+      "avg": -269,
+      "latest": -246,
       "coastal": 29.5,
       "inland": 30.37,
       "bfp": 2400,
@@ -54,8 +54,8 @@
     "d50": {
       "name": "Diesel 50ppm",
       "short": "Diesel 50",
-      "avg": -311,
-      "latest": -249,
+      "avg": -305,
+      "latest": -268,
       "coastal": 29.89,
       "inland": 30.66,
       "bfp": 2400,
@@ -65,8 +65,8 @@
     "ip": {
       "name": "Illuminating paraffin",
       "short": "Paraffin",
-      "avg": -385,
-      "latest": -277,
+      "avg": -372,
+      "latest": -299,
       "coastal": 22.9,
       "inland": 23.96,
       "bfp": 2550,
@@ -82,8 +82,8 @@
     "CEF figures exclude levy changes; the announced levy step is added separately.",
     "December prices are the published 2 Dec figures (inland and coastal); paraffin coastal is now the published wholesale price.",
     "December history finals remove the levy step (+50c petrol, +150c diesel); no slate change was itemised by the DMPR.",
-    "CEF figures are period averages from 27 Nov to 4 Dec; the latest-day figures are smaller over-recoveries after the 2 Dec price cut.",
-    "Market data for 7 Dec is from Trading Economics; no levy change beyond the scheduled end of relief has been announced."
+    "CEF figures are period averages from 27 Nov to 7 Dec; the latest-day petrol figures are much smaller over-recoveries after the 2 Dec price cut.",
+    "Market data for 8 Dec is from Trading Economics; no levy change beyond the scheduled end of relief has been announced."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
@@ -91,9 +91,9 @@
     "diesel": 238
   },
   "market": {
-    "brent_usd": 90.71,
-    "zar_per_usd": 17.39,
-    "as_of": "2026-12-07"
+    "brent_usd": 90.35,
+    "zar_per_usd": 17.43,
+    "as_of": "2026-12-08"
   },
   "history": [
     {
@@ -183,8 +183,8 @@
   ],
   "sources": [
     {
-      "label": "CEF: daily fuel price data (4 Dec)",
-      "url": "https://cefgroup.co.za/wp-content/uploads/2026/12/Daily-04-12-2026.pdf"
+      "label": "CEF: daily fuel price data (7 Dec)",
+      "url": "https://cefgroup.co.za/wp-content/uploads/2026/12/Daily-07-12-2026.pdf"
     },
     {
       "label": "SAnews: Finance Minister announces fuel levy relief (21 Oct)",
