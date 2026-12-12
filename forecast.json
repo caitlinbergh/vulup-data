@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "forecast",
   "updated": "2026-12-11",
-  "checked_at": "2026-12-11T18:42:17Z",
-  "last_run_summary": "CEF figures updated from the 10 Dec daily PDF (petrol 95 over-recovery 181c/l, diesel 500ppm 264c/l after 10 of 23 days) and market data updated to 11 Dec.",
+  "checked_at": "2026-12-12T18:42:25Z",
+  "last_run_summary": "No new CEF data since the 10 Dec daily PDF (the latest on the CEF site); market data refreshed with 11 Dec closing figures.",
   "period": {
     "adjustment_month": "January 2027",
     "adjustment_date": "2027-01-06",
@@ -87,7 +87,7 @@
     "December prices are the published 2 Dec figures (inland and coastal); paraffin coastal is now the published wholesale price.",
     "December history finals remove the levy step (+50c petrol, +150c diesel); no slate change was itemised by the DMPR.",
     "CEF figures are period averages from 27 Nov to 10 Dec; the latest-day petrol figures are much smaller over-recoveries after the 2 Dec price cut.",
-    "Market data for 11 Dec is from Trading Economics; no levy change beyond the scheduled end of relief has been announced."
+    "Market data for 11 Dec is from Trading Economics (Friday close); no levy change beyond the scheduled end of relief has been announced."
   ],
   "calibration": {
     "basis": "Jan-Nov 2026: mid-month CEF reading vs final levy-adjusted change",
@@ -95,8 +95,8 @@
     "diesel": 238
   },
   "market": {
-    "brent_usd": 85.09,
-    "zar_per_usd": 17.46,
+    "brent_usd": 84.77,
+    "zar_per_usd": 17.43,
     "as_of": "2026-12-11"
   },
   "history": [
