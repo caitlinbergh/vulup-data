@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "forecast",
   "updated": "2026-12-25",
-  "checked_at": "2026-12-25T18:42:38Z",
-  "last_run_summary": "CEF figures updated from the 24 Dec daily PDF (petrol 95 over-recovery 98c/l, diesel 500ppm 267c/l after 19 of 23 days) and market data updated to 24 Dec.",
+  "checked_at": "2026-12-26T18:42:12Z",
+  "last_run_summary": "No new data found.",
   "period": {
     "adjustment_month": "January 2027",
     "adjustment_date": "2027-01-06",
